@@ -1,0 +1,42 @@
+name: KHONAI HUSHYOR — KH Control
+version: "1.5.0"
+slug: khonai_hushyor
+description: Smart home panel with the MAYA voice assistant (Tajik / Russian / English)
+url: https://github.com/ZaFaR48/khonai-hushyor-addons
+arch:
+  - amd64
+image: ghcr.io/zafar48/khonai-hushyor-addon
+init: false
+startup: application
+boot: auto
+homeassistant_api: true
+ports:
+  8000/tcp: 8080
+ports_description:
+  8000/tcp: KH Control web panel
+webui: "http://[HOST]:[PORT:8000]/"
+panel_icon: mdi:home-heart
+options:
+  operator_password: ""
+  control_enabled: false
+  allow_lan: true
+  entities: "media_player.lg_webos_tv_ua85006la"
+  language: tg
+  timezone: Asia/Dushanbe
+  volume_confirm_above: 60
+  ai_enabled: false
+  demo: false
+schema:
+  operator_password: password
+  control_enabled: bool
+  allow_lan: bool
+  entities: str
+  language: list(tg|ru|en)
+  timezone: str
+  volume_confirm_above: int(10,100)
+  extra_hosts: str?
+  voice_token: password?
+  ai_enabled: bool
+  anthropic_api_key: password?
+  ai_model: str?
+  demo: bool
