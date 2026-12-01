@@ -11,6 +11,8 @@ Home Assistant through the Supervisor (no long-lived token needed).
    - `control_enabled`: turn on when you want to control devices, not only view them.
    - `entities`: comma-separated allow-list, e.g. `media_player.*,light.*`. More devices can be
      added later from the panel (Devices → Add devices).
+   - `installer_mode`: installer only. Turn on while you draw the client's house plan (Нақшаи хона),
+     turn off before handing over — the plan menu is then hidden from the client.
 4. Start, then open `http://<Home Assistant IP>:8080`.
 
 Data (users, schedules, audit log, backups) is stored in the add-on's `/data` and is included

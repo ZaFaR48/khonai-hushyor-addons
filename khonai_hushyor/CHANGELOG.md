@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.1
+- House plan (Нақшаи хона) is now an installer tool: hidden from clients. Turn on the new add-on option
+  `installer_mode` while setting up a home, turn it off before handover. Demo mode still shows it.
+
 ## 1.7.0
 - House plan in 3D (Нақшаи хона): every installation draws its own home — apartment, house or dacha with
   yard, fence, garage, pool — and controls devices by tapping them on the 3D model. Templates, a 2D editor,
