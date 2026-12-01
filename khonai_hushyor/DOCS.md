@@ -20,3 +20,10 @@ Home Assistant through the Supervisor (no long-lived token needed).
 
 Data (users, schedules, audit log, backups) is stored in the add-on's `/data` and is included
 in Home Assistant backups. Full guide (Tajik): docs/DEPLOYMENT.md in the main (private) KH repository.
+
+## Cameras
+
+Add cameras to Home Assistant first (ONVIF, Generic Camera with an RTSP address, or the brand's integration),
+then open **Камераҳо → Пайвасткунии камераҳо** in KH and press **«Ба KH илова кун»**. Full guide with RTSP
+addresses for Hikvision, Dahua, Tapo, Reolink and EZVIZ: `docs/CAMERAS.md` in the project repository.
+Never open router ports for cameras.

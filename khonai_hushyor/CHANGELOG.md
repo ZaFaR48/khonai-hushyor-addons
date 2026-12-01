@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.9.0
+- Connecting cameras (Камераҳо → Пайвасткунии камераҳо, owner): lists every camera Home Assistant has, checks
+  that it is online and gives a picture, explains each problem, and adds a camera to KH with one button.
+- Live video in the camera window (relayed from HA, camera passwords never reach KH), full screen.
+  Up to 10 minutes per view, at most 4 at once, every opening is written to the log. Falls back to one
+  picture per second when HA gives no stream.
+- Step-by-step guide for Hikvision, Dahua/Imou, Tapo, Reolink, EZVIZ (ONVIF / RTSP), with safety advice.
+- MAYA: «камераи даромадгоҳро нишон деҳ» opens that camera; «камераҳо кор мекунанд?» says which ones answer.
+
 ## 1.8.0
 - TV control hardened. MAYA now understands everyday Tajik and Russian: «овозро баланд/паст кун», «офоз»,
   «телевизорро кушо/хомӯш кун», «сделай погромче», «убавь звук».
