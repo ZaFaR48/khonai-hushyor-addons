@@ -1,5 +1,5 @@
 name: KHONAI HUSHYOR — KH Control
-version: "1.7.1"
+version: "1.8.0"
 slug: khonai_hushyor
 description: Smart home panel with the MAYA voice assistant (Tajik / Russian / English)
 url: https://github.com/ZaFaR48/khonai-hushyor-addons
@@ -42,3 +42,4 @@ schema:
   ai_model: str?
   demo: bool
   installer_mode: bool
+  tv_mac: str?

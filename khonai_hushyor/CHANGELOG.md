@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.8.0
+- TV control hardened. MAYA now understands everyday Tajik and Russian: «овозро баланд/паст кун», «офоз»,
+  «телевизорро кушо/хомӯш кун», «сделай погромче», «убавь звук».
+- Search and play on the TV: «суруди Шабнам Сурайёро мон», «включи фильм Титаник» — the TV's YouTube app
+  opens on the first matching video. Also a search box on the TV page.
+- Screen off with sound on (for music), screen on again.
+- Power on for LG TVs that sleep off the network: new option `tv_mac` (Wake-on-LAN).
+- TV self-check on the TV page (owner): shows exactly what blocks a command and how to fix it.
+- Clear reasons instead of error codes ("the TV is off, turn it on first").
+- Note: LG does not let Home Assistant change screen brightness; MAYA explains this and offers screen off.
+
 ## 1.7.1
 - House plan (Нақшаи хона) is now an installer tool: hidden from clients. Turn on the new add-on option
   `installer_mode` while setting up a home, turn it off before handover. Demo mode still shows it.
