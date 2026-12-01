@@ -27,3 +27,13 @@ Add cameras to Home Assistant first (ONVIF, Generic Camera with an RTSP address,
 then open **Камераҳо → Пайвасткунии камераҳо** in KH and press **«Ба KH илова кун»**. Full guide with RTSP
 addresses for Hikvision, Dahua, Tapo, Reolink and EZVIZ: `docs/CAMERAS.md` in the project repository.
 Never open router ports for cameras.
+
+## Camera alerts
+
+- `notify_service`: where phone alerts go, e.g. `notify.mobile_app_phone` (install the Home Assistant app on
+  the phone, then find the name in Developer tools → Actions). Empty = alerts only in the panel.
+- `night_hours`: `22:00-06:00` by default. Links marked "night only" alert only then; night events beep.
+- `camera_keep_days`: event photos are deleted after this many days (1–30, default 7).
+
+Link a sensor to a camera in **Камераҳо → Огоҳӣ аз камера**. For reliable person detection install Frigate:
+`docs/FRIGATE.md` in the project repository.

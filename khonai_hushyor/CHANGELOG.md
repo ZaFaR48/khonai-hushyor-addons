@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.10.0
+- Camera events (Камераҳо → Рӯйдодҳо: кӣ омад): link a person or motion sensor (Frigate person, Hikvision
+  line crossing, ONVIF motion) to a camera. Each time it fires KH takes a photo, writes it to the journal,
+  shows a live alert (a sound at night) and can send a phone notification.
+- New options: `notify_service` (e.g. `notify.mobile_app_phone`), `night_hours` (default `22:00-06:00`),
+  `camera_keep_days` (photos are deleted after 1–30 days, default 7). Photos stay on the Mini PC only.
+- "Night only" links for the shared entrance: no daytime alerts for neighbours.
+- MAYA: «кӣ омад?» / «кто приходил?» tells how many times and when someone came today.
+- Guide: docs/FRIGATE.md — Frigate with OpenVINO on an Intel i5 Mini PC, for a Hikvision camera.
+
 ## 1.9.0
 - Connecting cameras (Камераҳо → Пайвасткунии камераҳо, owner): lists every camera Home Assistant has, checks
   that it is online and gives a picture, explains each problem, and adds a camera to KH with one button.
