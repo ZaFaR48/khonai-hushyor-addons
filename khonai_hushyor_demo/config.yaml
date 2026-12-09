@@ -1,0 +1,31 @@
+name: KHONAI HUSHYOR — Demo (public showroom)
+version: "1.11.0"
+slug: khonai_hushyor_demo
+description: Public demo of KH Control for customers. A simulated home only, no access to Home Assistant
+url: https://github.com/ZaFaR48/khonai-hushyor-addons
+arch:
+  - amd64
+image: ghcr.io/zafar48/khonai-hushyor-addon
+init: false
+startup: application
+boot: auto
+ports:
+  8000/tcp: 8090
+ports_description:
+  8000/tcp: Public demo page (send it through Cloudflare Tunnel)
+webui: "http://[HOST]:[PORT:8000]/"
+panel_icon: mdi:storefront
+options:
+  showcase: true
+  allow_lan: true
+  extra_hosts: ""
+  contact_phone: ""
+  language: tg
+  timezone: Asia/Dushanbe
+schema:
+  showcase: bool
+  allow_lan: bool
+  extra_hosts: str?
+  contact_phone: str?
+  language: list(tg|ru|en)
+  timezone: str

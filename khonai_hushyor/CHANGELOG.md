@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.11.0
+- New companion add-on **KHONAI HUSHYOR — Demo** for a public showroom on your own domain (through
+  Cloudflare Tunnel): simulated home, no Home Assistant access, visitors cannot save anything, resets every
+  30 minutes, rate-limited, order button with your phone, WhatsApp and Telegram.
+- No change to the main add-on's behaviour.
+
 ## 1.10.0
 - Camera events (Камераҳо → Рӯйдодҳо: кӣ омад): link a person or motion sensor (Frigate person, Hikvision
   line crossing, ONVIF motion) to a camera. Each time it fires KH takes a photo, writes it to the journal,
