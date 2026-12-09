@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.12.0
+- Fix: opening the showroom on the home network (http://<mini-pc>:8090) showed "host_rejected".
+
 ## 1.11.0
 - First release: public showroom of KH Control (simulated home, no Home Assistant access, read-only for
   visitors, resets every 30 minutes, rate-limited, order button with phone / WhatsApp / Telegram).

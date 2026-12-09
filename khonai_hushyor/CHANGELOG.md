@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.12.0
+- New **Add devices** page (menu → Илова кардани дастгоҳҳо): every Home Assistant entity sorted into plain
+  categories — lights, sockets, switches, air conditioners and heating, curtains, locks, sensors, cameras, TVs…
+- Search in Tajik, Russian or English ("розетка", "кондитсионер", "socket"), one-tap **Add**, and **Add all**
+  for a whole category. Devices that just appeared in Home Assistant are marked **New**, with a badge in the menu.
+- Step-by-step pairing guide for Tuya / Smart Life, Sonoff, Xiaomi, Zigbee, Matter, IR air conditioners and TVs,
+  with a button that opens the right integration in Home Assistant.
+- Fix: the Demo add-on opened on the home network showed "host_rejected"; a simulator now needs no password there.
+
 ## 1.11.0
 - New companion add-on **KHONAI HUSHYOR — Demo** for a public showroom on your own domain (through
   Cloudflare Tunnel): simulated home, no Home Assistant access, visitors cannot save anything, resets every
