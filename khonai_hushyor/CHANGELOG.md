@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.14.0
+- TV page is now a real remote: arrows, OK, Back and Home work inside YouTube and any other TV app, including
+  YouTube's "who is watching?" screen.
+- YouTube search in the panel: results with pictures, tap one to open it on the TV.
+- Videos are opened with the full YouTube address that newer LG TVs expect (before, YouTube could open
+  without starting the video).
+- MAYA: "мусиқӣ мон", "кино мон дар телевизор", "поставь мультики", "найди на ютубе…", and remote keys by voice:
+  "ок", "назад", "вправо 3 раза", "ба чап".
+- Fix: on small phones the TV buttons ran off the screen.
+
 ## 1.13.0
 - TV: the power button now wakes a switched-off TV that Home Assistant reports as "unavailable"
   (needs `tv_mac`, the Wake on LAN integration and Wake on LAN enabled on the TV).

@@ -1,5 +1,5 @@
 name: KHONAI HUSHYOR — Demo (public showroom)
-version: "1.13.0"
+version: "1.14.0"
 slug: khonai_hushyor_demo
 description: Public demo of KH Control for customers. A simulated home only, no access to Home Assistant
 url: https://github.com/ZaFaR48/khonai-hushyor-addons

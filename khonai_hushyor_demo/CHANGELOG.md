@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.14.0
+- Same image as KH Control 1.14.0: TV remote keys and YouTube search.
+
 ## 1.13.0
 - Same image as KH Control 1.13.0: better Russian for MAYA, TV screen brightness.
 
