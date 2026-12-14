@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.13.0
+- Same image as KH Control 1.13.0: better Russian for MAYA, TV screen brightness.
+
 ## 1.12.0
 - Fix: opening the showroom on the home network (http://<mini-pc>:8090) showed "host_rejected".
 

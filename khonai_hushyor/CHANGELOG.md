@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.13.0
+- TV: the power button now wakes a switched-off TV that Home Assistant reports as "unavailable"
+  (needs `tv_mac`, the Wake on LAN integration and Wake on LAN enabled on the TV).
+- TV: screen brightness from the panel and by voice (LG webOS). KH reads the level back from the TV and
+  says so if the TV refuses the change.
+- MAYA understands far more everyday Russian: many more verb forms, brightness, warmer / cooler, air
+  conditioner, "turn everything off", opening YouTube or Netflix by their Russian names.
+- Fix: "louder to 30" added 30 to the volume instead of setting 30; "dim the brightness" lowered the volume.
+
 ## 1.12.0
 - New **Add devices** page (menu → Илова кардани дастгоҳҳо): every Home Assistant entity sorted into plain
   categories — lights, sockets, switches, air conditioners and heating, curtains, locks, sensors, cameras, TVs…
